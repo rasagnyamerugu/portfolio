@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rasagnya—Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#home"> Merugu Rasagnya</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#skills" onclick="closeMenu()">Skills</a>
+    <a href="#projects" onclick="closeMenu()">Projects</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="hero-inner">
+      <span class="hero-tag">👋 Available for opportunities</span>
+      <h1>Hi, I'm <span>Merugu Rasagnya</span><br>Frontend Developer</h1>
+      <p class="hero-sub">
+        I build clean, responsive web experiences. Passionate about turning ideas into
+        intuitive interfaces with HTML, CSS, JavaScript and modern frameworks.
+      </p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <p class="section-label">What I bring</p>
+    <h2>Skills &amp; Technologies</h2>
+    <p class="skills-intro">A toolkit built over time through projects, courses, and hands-on practice.</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon icon-blue">🌐</div>
+        <h3>Frontend Development</h3>
+        <p>Building responsive, accessible UIs with modern web technologies.</p>
+        <div class="tags">
+          <span class="tag">HTML5</span><span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon icon-green">⚛️</div>
+        <h3>Frameworks</h3>
+        <p>Working with component-based libraries to build scalable applications.</p>
+        <div class="tags">
+          <span class="tag">React</span><span class="tag">Flexbox</span>
+          <span class="tag">CSS Grid</span><span class="tag">SASS</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon icon-amber">🛠️</div>
+        <h3>Tools &amp; Workflow</h3>
+        <p>Version control, collaboration, and modern development practices.</p>
+        <div class="tags">
+          <span class="tag">Git</span><span class="tag">GitHub</span>
+          <span class="tag">VS Code</span><span class="tag">Figma</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon icon-purple">🔗</div>
+        <h3>Backend Basics</h3>
+        <p>Understanding of server-side concepts for full-stack awareness.</p>
+        <div class="tags">
+          <span class="tag">Node.js</span><span class="tag">REST APIs</span>
+          <span class="tag">Python</span><span class="tag">SQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section-label">What I've built</p>
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-thumb thumb-1">P1</div>
+        <div class="project-body">
+          <h3>E-Commerce Store</h3>
+          <p>A fully responsive online store with product filtering, cart functionality, and a clean checkout flow built with HTML, CSS and vanilla JavaScript.</p>
+          <div class="project-links">
+            <a href="#" class="project-link link-solid">Live Demo</a>
+            <a href="#" class="project-link link-ghost">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-thumb thumb-2">P2</div>
+        <div class="project-body">
+          <h3>Weather Dashboard</h3>
+          <p>Real-time weather app using the OpenWeather API, displaying current conditions, hourly forecasts and dynamic backgrounds based on weather state.</p>
+          <div class="project-links">
+            <a href="#" class="project-link link-solid">Live Demo</a>
+            <a href="#" class="project-link link-ghost">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-thumb thumb-3">P3</div>
+        <div class="project-body">
+          <h3>Task Manager App</h3>
+          <p>A drag-and-drop Kanban board with local storage persistence, priority labels, and deadline tracking. Built with React and CSS modules.</p>
+          <div class="project-links">
+            <a href="#" class="project-link link-solid">Live Demo</a>
+            <a href="#" class="project-link link-ghost">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section-label">Let's talk</p>
+    <h2>Get In Touch</h2>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>I'd love to hear from you</h3>
+        <p>Whether you have a question, a project idea, or just want to connect — my inbox is open.</p>
+        <div class="contact-item">
+          <div class="contact-item-icon">📧</div>
+          <span>rasagnyarasu2@gmail.com</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <span>Warangal, India</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">💼</div>
+          <span>github.com/rasagnyamerugu</span>
+        </div>
+      </div>
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Ravi Kumar" required />
+          </div>
+          <div>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="ravi@email.com" required />
+          </div>
+        </div>
+        <div>
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Project inquiry" required />
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell me about your project or idea..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn" id="submitBtn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 Merugu Rasagnya. Built with HTML, CSS &amp; JavaScript.</span>
+    <div class="footer-links">
+      <a href="https://github.com/rasagnyamerugu" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/rasagnya-merugu-8b2440379/" target="_blank">LinkedIn</a>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
